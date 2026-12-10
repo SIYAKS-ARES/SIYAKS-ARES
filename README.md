@@ -1,9 +1,9 @@
 <h1 align="center">Hello, I'm Mehmet Said Hüseyinoğlu</h1>
 
-<h3 align="center">Software Engineer | Backend Architecture & AI Integrations</h3>
+<h3 align="center">Software Engineer | LLM & NLP · Backend · AI Integrations</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&width=480&lines=Backend+%2B+LLM+Integrations;Bridging+AI+Research+%26+Production;Open+to+Work" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&width=480&lines=LLM+%26+NLP+Engineering;Backend+%2B+LLM+Integrations;Bridging+AI+Research+%26+Production;Open+to+Work" />
 </p>
 
 <div align="center">
@@ -23,7 +23,7 @@
 - **R&D Committee Leader** at Teknofest Club, Fırat University
 - Organizer of **Fırat University's first Datathon**
 - Alumnus of OUA and Yapay Zeka ve Teknoloji Akademisi
-- **Open to work**: backend and AI integration roles
+- **Open to work**: full-time AI/NLP (LLM), backend and AI integration roles
 - Reach me at: **msaidhuseyinoglu@gmail.com**
 
 ---
@@ -53,8 +53,9 @@
 
 ### Research & R&D
 
-**TÜBİTAK 1001 – Digital Internship Platform** | Flutter & Firebase Developer  
+**TÜBİTAK 1001 – Digital Internship Platform** | Software Lead (Flutter/Firebase)  
 *October 2025 – Present*
+- Lead a team of 3 engineers and own the platform end to end; running in production with 5 pilot schools
 
 **TÜBİTAK 2209-A – AI-Powered Skin Cancer Detection** | AI Engineer  
 *April 2025 – April 2026 (Completed)*
@@ -70,7 +71,7 @@
 *Full-stack LLM-based PDF analysis system with Flask, MongoDB, and RAG (LangChain, Ollama, OpenAI, Gemini)*
 
 **TÜBİTAK 2209-A – AI-Powered Skin Cancer Detection**  
-*Ultra-Hybrid Attention Network ensemble (EfficientNet-B4, Swin Transformer, ConvNeXt) achieving 0.968 AUC, integrated with a Clinical Decision Support System using RAG-based LLMs*
+*Ultra-Hybrid Attention Network ensemble (EfficientNet-B4, Swin Transformer, ConvNeXt) reaching 0.9233 AUC, 85.95% recall and 82.31% accuracy on a 45,534-image test set, integrated with a Clinical Decision Support System using RAG-based LLMs*
 
 **OPERION – Next-Gen Commercial Automation System**  
 *Comprehensive ERP/CRM system built with .NET 10, C#, and Google Gemini AI featuring RAG architecture for intelligent business insights*
@@ -101,12 +102,12 @@
 
 ### Tech Stack
 
-**Languages:** Java, Python, Dart, C#, JavaScript, TypeScript  
-**Backend:** Spring Boot, Spring Data JPA, Flask, .NET, Microservices, REST APIs  
-**AI/ML:** PyTorch, TensorFlow, Transformers, CNN/LSTM, LangChain, RAG, LLM Integrations (Gemini, OpenAI, Ollama)  
+**Languages:** Java, Python, SQL, Dart, C#, JavaScript, TypeScript  
+**Backend:** Spring Boot, Spring Data JPA, FastAPI, Flask, .NET, Microservices, REST APIs  
+**AI/ML:** PyTorch, TensorFlow, Transformers, CNN/LSTM, LangChain, RAG, MCP (Model Context Protocol), LLM Integrations (Gemini, OpenAI, Ollama)  
 **Computer Vision:** OpenCV, MediaPipe  
 **Mobile & BaaS:** Flutter, Firebase (Realtime DB, Firestore, Auth)  
-**Databases:** Oracle DB, PostgreSQL, MongoDB, SQLite, Neo4j, Vector Search  
+**Databases:** Oracle DB (PL/SQL), PostgreSQL, MongoDB, SQLite, Neo4j, Vector Search  
 **DevOps & Tools:** Docker, Git, GitHub Actions, Jenkins CI/CD, Postman, Swagger, Selenium, Entity Framework Core
 
 ---
