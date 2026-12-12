@@ -104,9 +104,10 @@
 
 **Languages:** Java, Python, SQL, Dart, C#, JavaScript, TypeScript  
 **Backend:** Spring Boot, Spring Data JPA, FastAPI, Flask, .NET, Microservices, REST APIs  
-**AI/ML:** PyTorch, TensorFlow, Transformers, CNN/LSTM, LangChain, RAG, MCP (Model Context Protocol), LLM Integrations (Gemini, OpenAI, Ollama)  
+**AI/ML:** PyTorch, TensorFlow, Transformers, PEFT/TRL (LoRA, DPO), CNN/LSTM, LangGraph, LangChain, RAG, MCP (Model Context Protocol), LLM Integrations (Gemini, OpenAI, Ollama)  
 **Computer Vision:** OpenCV, MediaPipe  
 **Mobile & BaaS:** Flutter, Firebase (Realtime DB, Firestore, Auth)  
+**Data Engineering:** Kafka, Spark, Delta Lake, Airflow, Debezium  
 **Databases:** Oracle DB (PL/SQL), PostgreSQL, MongoDB, SQLite, Neo4j, Vector Search  
 **DevOps & Tools:** Docker, Git, GitHub Actions, Jenkins CI/CD, Postman, Swagger, Selenium, Entity Framework Core
 
